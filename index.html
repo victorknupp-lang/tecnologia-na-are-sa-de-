@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologia na Saúde</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tecnologia na Saúde</h1>
+        <p class="intro">A tecnologia transforma a medicina, salvando vidas com mais eficiência através de inovações constantes.</p>
+        
+        <div class="cards-container">
+            <div class="card" onclick="mostrarDetalhes('IA e Diagnósticos', 'Algoritmos avançados analisam exames em minutos, detectando doenças precocemente.')">
+                <h3>IA & Diagnósticos</h3>
+                <p>Acelera a detecção de doenças com precisão.</p>
+            </div>
+            <div class="card" onclick="mostrarDetalhes('Telemedicina', 'Consultas virtuais que rompem barreiras geográficas e agilizam o atendimento.')">
+                <h3>Telemedicina</h3>
+                <p>Consultas médicas de qualquer lugar.</p>
+            </div>
+            <div class="card" onclick="mostrarDetalhes('Wearables', 'Relógios inteligentes monitoram batimentos cardíacos e oxigenação em tempo real.')">
+                <h3>Wearables</h3>
+                <p>Monitoramento de sinais vitais em tempo real.</p>
+            </div>
+            <div class="card" onclick="mostrarDetalhes('Robótica & Genética', 'Cirurgias milimétricas menos invasivas e remédios baseados no DNA do paciente.')">
+                <h3>Robótica & Genética</h3>
+                <p>Cirurgias precisas e tratamentos personalizados.</p>
+            </div>
+        </div>
+
+        <div id="painel-detalhes" class="painel escondido">
+            <h4 id="detalhe-titulo">Selecione um card</h4>
+            <p id="detalhe-texto">Clique em um dos pilares acima para saber mais.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
